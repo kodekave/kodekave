@@ -4,15 +4,6 @@ I'm Komal. I work in the founder's office and on go-to-market for early-stage te
 
 **[Website](https://komalkedarnath.wiki)** · **[Dry Powder Dispatch](https://komalkedarnath.wiki/dispatch/)** · **[Services](https://komalkedarnath.wiki/services/)** · **[LinkedIn](https://www.linkedin.com/in/komalkedarnath/)**
 
-## What I'm building
-
-| | |
-|---|---|
-| [**Krillium**](https://komalkedarnath.wiki/krillium/) | A lead-intelligence radar for GTM engineers. |
-| [**Dry Powder Dispatch**](https://komalkedarnath.wiki/dispatch/) | Where startup money is moving, in plain English. |
-| [**Open CapIQ Workbench**](https://github.com/kodekave/open-capiq-workbench) | Open-source alternatives to S&P Capital IQ, with live valuation tools. |
-| [**komalkedarnath.wiki**](https://github.com/kodekave/kodekave.github.io) | Source for my site. |
-
 ## How I help founders
 
 - Go-to-market strategy
